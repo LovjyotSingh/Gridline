@@ -61,3 +61,13 @@ src/
   App.tsx          formula bar, keyboard, clipboard, undo, CSV, saving
   sample.ts        sample sheet and 10,000-row test data
 ```
+
+## License
+
+© 2026 Lovjyot Singh. All rights reserved.
+
+This is my own work, published so that recruiters and reviewers can read it. It is not open source. You may not copy, reuse, modify or redistribute this code or its design, in whole or in part, without my written permission. To ask, contact me through [lovjyotsingh.github.io](https://lovjyotsingh.github.io).
+
+Copies made without permission will be reported to GitHub with a DMCA takedown notice. GitHub removes infringing copies and can suspend accounts that infringe repeatedly.
+
+GitHub's Terms of Service let anyone view and fork this public repository on GitHub. Any other use needs my permission. Full terms: [LICENSE](LICENSE).
